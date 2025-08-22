@@ -1,0 +1,23 @@
+html {
+  font-family: sans-serif;
+}
+
+form {
+  width: 600px;
+  margin: 0 auto;
+}
+
+div {
+  margin-bottom: 10px;
+}
+
+fieldset {
+  background: cyan;
+  border: 5px solid rgb(255, 179, 0);
+}
+
+legend {
+  padding: 10px;
+  background: rgb(255, 183, 0);
+  color: rgb(1, 56, 255);
+}
