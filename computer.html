@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello</title>
+  <h1>  <header>
+        Welcome To Our Web-Site
+    </header> </h1>
+    <!-- It Is Used For Navigation Bars And Their CSS Can Be Added For A Navbar We Should Use Id Or Class Functionality For Designing Lol -->
+     <nav class="crumbs">
+  <ol>
+    <li class="crumb"><a href="#">Bikes</a></li>
+    <li class="crumb"><a href="#">BMX</a></li>
+    <li class="crumb">Jump Bike 3000</li>
+  </ol>
+</nav>
+<!-- Adds A Navigation Menu To Our Page Its Mainly Used At Laning Page to go to sign in / sign up page and add styles as usual -->
+<h1>Jump Bike 3000</h1>
+<p>
+  This BMX bike is a solid step into the pro world. It looks as legit as it
+  rides and is built to polish your skills.
+</p>
+
+    <style>
+        kbd {
+  border-radius: 3px;
+  padding: 1px 2px 0;
+  border: 1px solid black;
+}
+#s1{
+    background-color: darkgrey;
+}
+.forecast {
+  margin: 0;
+  padding: 0.3rem;
+  background-color: #eeeeee;
+}
+
+.forecast > h1,
+.day-forecast {
+  margin: 0.5rem;
+  padding: 0.3rem;
+  font-size: 1.2rem;
+}
+
+.day-forecast {
+  background: right/contain content-box border-box no-repeat
+    url("/shared-assets/images/examples/rain.svg") white;
+}
+
+.day-forecast > h2,
+.day-forecast > p {
+  margin: 0.2rem;
+  font-size: 1rem;
+}
+aside {
+  width: 40%;
+  padding-left: 0.5rem;
+  margin-left: 0.5rem;
+  float: right;
+  box-shadow: inset 5px 0 5px -5px #29627e;
+  font-style: italic;
+  color: #29627e;
+}
+
+aside > p {
+  margin: 0.5rem;
+}
+details {
+  border: 1px solid #aaaaaa;
+  border-radius: 4px;
+  padding: 0.5em 0.5em 0;
+}
+
+summary {
+  font-weight: bold;
+  margin: -0.5em -0.5em 0;
+  padding: 0.5em;
+}
+
+details[open] {
+  padding: 0.5em;
+}
+
+details[open] summary {
+  border-bottom: 1px solid #aaaaaa;
+  margin-bottom: 0.5em;
+}
+figure {
+  border: thin silver solid;
+  display: flex;
+  flex-flow: column;
+  padding: 5px;
+  max-width: 220px;
+  margin: auto;
+}
+
+img {
+  max-width: 220px;
+  max-height: 150px;
+}
+
+figcaption {
+  background-color: #222222;
+  color: white;
+  font: italic smaller sans-serif;
+  padding: 3px;
+  text-align: center;
+}
+article {
+  min-height: 100%;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  padding: 5px;
+  background-color: #45a1ff;
+  color: white;
+}
+h1,
+h2 {
+  margin: 0;
+}
+nav {
+  border-bottom: 1px solid black;
+}
+
+.crumbs ol {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.crumb {
+  display: inline-block;
+}
+
+.crumb a::after {
+  display: inline-block;
+  color: black;
+  content: ">";
+  font-size: 80%;
+  font-weight: bold;
+  padding: 0 3px;
+}
+
+
+ 
+
+
+    </style>
+</head>
+<body>
+<h1><code></code></h1><br>
+<p>
+  The <code style="font-size: large;">push()</code> method adds one or more elements to the end of an
+  array and returns the new length of the array.
+</p>
+<!-- Used To Show Code  -->
+<pre><code> def calculate_area(radius): 
+    pi = 3.14159
+    return pi * radius ** 2
+    </code></pre>
+    <!-- Used To Add Predefined Code We Use Combination Of Pre And Code !! -->
+    <p>
+  Please press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd> to re-render an
+   page.
+</p><br>
+<!-- Used to show keyboard shortcuts -->
+ <p>
+  If a syntax error occurs, the tool will output the initial command you typed
+  for your review:
+</p>
+<blockquote>
+  <samp><kbd>custom-git ad my-new-file.cpp</kbd></samp>
+</blockquote><br>
+<p>
+  <samp>Keyboard not found <br />Press F1 to continue</samp>
+</p>
+<p><var>Hello</var></p><br>
+<pre><code>
+    #include <stdio.h>
+     int main(){
+        printf("Hello World !\n");
+        return 0;
+     }   
+
+</code><br>
+<mark>Marked Me lol</mark>
+
+</pre>
+<p>The Out Put Is <samp id="s1">Hello World !</samp></p>
+<br>
+<main>
+    <h1>Main Heading </h1>
+    <p>Primary Content Of Our Page !</p>
+</main>
+<br>
+<section><header>
+   <h1>Why Choose Apple</h1></header><br>
+  <h2>Introduction</h2>
+  <p>
+    This document provides a guide to help with the important task of choosing
+    the correct Apple.
+  </p>
+</section>
+
+<section>
+  <h2>Criteria</h2>
+  <p>
+    There are many different criteria to be considered when choosing an Apple —
+    size, color, firmness, sweetness, tartness...
+  </p>
+</section><br>
+<article class="forecast">
+  <h1>Weather forecast for Seattle</h1>
+  <article class="day-forecast">
+    <h2>03 March 2018</h2>
+    <p>Rain.</p>
+  </article>
+  <article class="day-forecast">
+    <h2>04 March 2018</h2>
+    <p>Periods of rain.</p>
+  </article>
+  <article class="day-forecast">
+    <h2>05 March 2018</h2>
+    <p>Heavy rain.</p>
+  </article>
+</article>
+
+<!-- Used To Define Articles In HTML , It Helps Us Improve SEO 
+ Other Than This We Can Improve Our SEO By Using Meta Tags And Header Files  -->
+ <br>
+ <p>
+  Salamanders are a group of amphibians with a lizard-like appearance, including
+  short legs and a tail in both larval and adult forms.
+</p>
+<!-- It Is Suggested To First Add Aside Tag And After Use Main Paragraph Tag We Should Use Only 3 Or Less Type Of "Typography" For User To Feel Familier lol -->
+<aside>
+  <p>The Rough-skinned Newt defends itself with a deadly neurotoxin.</p>
+</aside>
+<!-- We Must Use CSS In Order To Make That Text Aside  -->
+<p>
+  Lorem ipsum dolor sit amet consectetur, adipisicing elit. Odit ad dolor ea aut cum molestiae est corporis aspernatur in mollitia officiis temporibus, quasi, voluptate veniam, soluta optio! Earum, perferendis? Porro ea quaerat officia nihil adipisci labore amet iusto, sapiente inventore incidunt perspiciatis temporibus. Est id nihil cupiditate aspernatur repellat ut.
+</p>
+<!-- We Use Thiss To Write Text Aside Other Text We Can Add Links Here To Co-Related Articles And It Looks Clean Mainly Used For Blog Pages And Those Pages Which Contain More Text -->
+ <figure>
+  <img
+    src="example.jpg"
+    alt="Elephant at sunset" />
+  <figcaption>A Pic Of Sunset</figcaption>
+</figure>
+<!-- We Can Add Captions Of A Picture And Add Styles Mainly Used  -->
+<details>
+  <summary>About Me</summary>
+  I Am Learning Fronted > HTML And CSS Right Now And Dream To Be A FSD.
+</details>
+<!-- Its Used To Make A Dropdown Details Menu If I Click On About It Will Show Text After </summary> Tag And Before </details> It Will Be Considered As Extra Detail !! -->
+ <br>
+ <details>
+    <summary>My Phone's Specs</summary>
+    <ul style="list-style-type: disc;">
+        <li>
+            Snapdragon 8s Gen 3
+        </li>
+        <li>
+            12/256
+        </li>
+        <li>
+            50 MP Main Camara
+        </li>
+        <li>
+            Pheonix White Color
+        </li>
+    </ul>
+ </details>
+ <br>
+ <details>
+    <summary>Table</summary>
+    <table border="2">
+        <tr>
+        <td>Header1</td>
+        <td>Header2</d>
+        </tr>
+        <tr>
+            <td>Data1</td>
+            <td>Data2</td>
+        </tr>
+       
+
+    </table>
+ </details>
+ <br>
+ <article>
+  <h1>How to be a wizard</h1>
+  <ol>
+    <li>Grow a long, majestic beard.</li>
+    <li>Wear a tall, pointed hat.</li>
+    <li>Have I mentioned the beard?</li>
+  </ol>
+  <footer>
+    <p>© 2018 Gandalf</p>
+    <br>
+   
+
+
+
+  </footer>
+</article>
+<!-- Only One Footer Per Html Document , Can Be Only Used One Time Lol ! -->
+ 
+</body>
+</html>
